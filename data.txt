@@ -1,0 +1,10 @@
+Vitamin C Serum,Garnier,200,1000.0,France
+Skin Cleanser,Cetaphil,95,280.0,Switzerland
+Sunscreen,Aqualogica,188,700.0,India
+Moisturizing Cream,Nivea,150,450.0,Germany
+Toner,The Body Shop,424,600.0,UK
+Face Wash,Himalaya,299,180.0,India
+Night Cream,Olay,55,1200.0,USA
+Face Serum,The Ordinary,60,950.0,Canada
+Sheet Mask,Innisfree,210,100.0,South Korea
+Eye Cream,Kiehl's,62,1500.0,USA
